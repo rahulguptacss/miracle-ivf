@@ -1,0 +1,868 @@
+{
+  "common": {
+    "Header": {
+      "topbar": {
+        "phone": "+100000000000",
+        "email": "info@xyz.com",
+        "address": "123 Education Lane, New York, NY 10001",
+        "socials": [
+          { "icon": "facebook", "href": "https://www.facebook.com" },
+          { "icon": "instagram", "href": "https://www.instagram.com" },
+          { "icon": "youtube", "href": "https://www.youtube.com" },
+          { "icon": "linkedin", "href": "https://www.linkedin.com" }
+        ]
+      },
+      "logo_image": "/logo/logo.webp",
+      "logo_text": "Miracle IVF",
+      "logo_subtext": "FERTILITY CENTRE",
+      "links": [
+        { "name": "Home", "href": "/", "active": true },
+        {
+          "name": "About Us",
+          "href": "/about",
+          "sublinks": [
+            { "name": "About Us", "href": "/about" },
+            { "name": "Mission & Vision", "href": "/mission-vision" }
+          ]
+        },
+        { "name": "Our Services", "href": "/services" },
+        { "name": "Why Choose Us", "href": "/why-choose-us" },
+        { "name": "Gallery", "href": "/gallery" },
+        { "name": "Testimonials", "href": "/testimonials" },
+        {
+          "name": "Pages",
+          "href": "#",
+          "sublinks": [
+            { "name": "Our Team", "href": "/team" },
+            { "name": "Awards & Achievements", "href": "/awards" },
+            { "name": "FAQ", "href": "/faq" }
+          ]
+        },
+        { "name": "Blog", "href": "/blog" },
+        { "name": "Contact Us", "href": "/contact" }
+      ],
+      "button_text": "Book an Appointment",
+      "button_link": "/book-an-appointment"
+    },
+    "Footer": {
+      "logo_image": "/logo/logo.webp",
+      "bg_image": "/images/footer.webp",
+      "logo_text": "Miracle IVF",
+      "logo_subtext": "FERTILITY CENTRE",
+      "description": "A trusted fertility centre dedicated to helping individuals and couples achieve their dream of parenthood with advanced treatment, expert care, and compassion.",
+      "socials": [
+        { "icon": "facebook", "href": "https://www.facebook.com" },
+        { "icon": "instagram", "href": "https://www.instagram.com" },
+        { "icon": "youtube", "href": "https://www.youtube.com" },
+        { "icon": "linkedin", "href": "https://www.linkedin.com" }
+      ],
+      "explore_links": [
+        { "name": "Home", "href": "/" },
+        { "name": "About Us", "href": "/about" },
+        { "name": "Mission & Vision", "href": "/mission-vision" },
+        { "name": "Why Choose Us", "href": "/why-choose-us" },
+        { "name": "Our Team", "href": "/team" },
+        { "name": "Awards & Achievements", "href": "/awards" }
+      ],
+      "service_links": [
+        { "name": "Our Services", "href": "/services" },
+        { "name": "IVF Treatment", "href": "/services/ivf-treatment" },
+        { "name": "ICSI Treatment", "href": "/services/icsi-treatment" },
+        { "name": "Egg Freezing", "href": "/services/egg-freezing" },
+        { "name": "Embryo Freezing", "href": "/services/embryo-freezing" },
+        { "name": "IUI Treatment", "href": "/services/iui-treatment" }
+      ],
+      "useful_links": [
+        { "name": "Gallery", "href": "/gallery" },
+        { "name": "Blog", "href": "/blog" },
+        { "name": "FAQ", "href": "/faq" },
+        { "name": "Contact Us", "href": "/contact" },
+        { "name": "Privacy Policy", "href": "/privacy-policy" },
+        { "name": "Terms & Conditions", "href": "/terms-conditions" }
+      ],
+      "contact_cards": [
+        { "icon": "mapPin", "label": "Address", "value": "123 Education Lane, New York, NY 10001" },
+        { "icon": "phone", "label": "Phone", "value": "+100000000000" },
+        { "icon": "mail", "label": "Email", "value": "info@xyz.com" }
+      ],
+      "button_text": "Book an Appointment",
+      "button_link": "/book-an-appointment",
+      "copyright": "Copyright © 2026. All rights reserved. Powered by",
+      "powered_by": {
+        "label": "Lestow",
+        "href": "https://lestow.com"
+      }
+    }
+  },
+  "pages": {
+    "home": {
+      "metadata": {
+        "title": "Miracle IVF - Advanced IVF & Fertility Care",
+        "description": "Comprehensive and compassionate fertility solutions with advanced technology, helping you achieve your dream of parenthood."
+      },
+      "components": [
+        { "key": "hero", "component": "Hero" },
+        { "key": "about", "component": "About" },
+        { "key": "services", "component": "Services" },
+        { "key": "why_choose", "component": "WhyChoose" },
+        { "key": "testimonials", "component": "Testimonials" },
+        { "key": "faq", "component": "Faq" },
+        { "key": "blog", "component": "Blog" }
+      ]
+    },
+    "about": {
+      "metadata": { "title": "About Us | Miracle IVF" },
+      "components": [
+        { "key": "about", "component": "About" },
+        { "key": "why_choose", "component": "WhyChoose" },
+        { "key": "stats", "component": "Stats" },
+        { "key": "team", "component": "Team" },
+        { "key": "testimonials", "component": "Testimonials" }
+      ]
+    },
+    "missionVision": {
+      "metadata": { "title": "Mission & Vision | Miracle IVF" },
+      "components": [{ "key": "missionVision", "component": "MissionVision" }]
+    },
+    "whyChooseUs": {
+      "metadata": { "title": "Why Choose Us | Miracle IVF" },
+      "components": [
+        { "key": "why_choose", "component": "WhyChoose" },
+        { "key": "stats", "component": "Stats" },
+        { "key": "testimonials", "component": "Testimonials" }
+      ]
+    },
+    "services": {
+      "metadata": { "title": "Our Services | Miracle IVF" },
+      "components": [{ "key": "services", "component": "Services" }]
+    },
+    "blog": {
+      "metadata": { "title": "Blog | Miracle IVF" },
+      "components": [{ "key": "blog", "component": "Blog" }]
+    },
+    "testimonials": {
+      "metadata": { "title": "Testimonials | Miracle IVF" },
+      "components": [{ "key": "testimonials", "component": "Testimonials" }]
+    },
+    "team": {
+      "metadata": { "title": "Our Team | Miracle IVF" },
+      "components": [{ "key": "team", "component": "Team" }]
+    },
+    "awards": {
+      "metadata": { "title": "Awards & Achievements | Miracle IVF" },
+      "components": [
+        { "key": "awards", "component": "Awards" },
+        { "key": "stats", "component": "Stats" }
+      ]
+    },
+    "bookAnAppointment": {
+      "metadata": { "title": "Book An Appointment | Miracle IVF" },
+      "components": [{ "key": "appointment", "component": "Appointment" }]
+    },
+    "gallery": {
+      "metadata": { "title": "Gallery | Miracle IVF" },
+      "components": [{ "key": "gallery", "component": "Gallery" }]
+    },
+    "faq": {
+      "metadata": { "title": "FAQ | Miracle IVF" },
+      "components": [{ "key": "faq", "component": "Faq" }]
+    },
+    "contact": {
+      "metadata": { "title": "Contact Us | Miracle IVF" },
+      "components": [{ "key": "contact", "component": "Contact" }]
+    },
+    "privacyPolicy": {
+      "metadata": { "title": "Privacy Policy | Miracle IVF" },
+      "components": [{ "key": "privacyPolicy", "component": "Legal" }]
+    },
+    "termsConditions": {
+      "metadata": { "title": "Terms & Conditions | Miracle IVF" },
+      "components": [{ "key": "termsConditions", "component": "Legal" }]
+    }
+  },
+  "sections": {
+    "hero": {
+      "eyebrow": "MIRACLE IVF — FERTILITY CENTRE",
+      "title_line1": "Advanced IVF &",
+      "title_highlight": "Fertility Care",
+      "title_end": "for You",
+      "description": "Comprehensive and compassionate fertility solutions with advanced technology, helping you achieve your dream of parenthood.",
+      "button_text": "Book an Appointment",
+      "button_link": "/book-an-appointment",
+      "left_image": "/hero/h1.webp",
+      "right_image": "/hero/h2.webp"
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "title_line1": "Your Trusted Partner",
+      "title_highlight": "Parenthood",
+      "title_line2": "in Your",
+      "description": "We are a leading IVF and fertility centre dedicated to helping individuals and couples overcome fertility challenges with advanced treatments, compassionate care, and personalized support.",
+      "button_text": "EXPLORE MORE",
+      "button_link": "/about",
+      "video_label": "Our Services",
+      "main_image": "/about/2.webp",
+      "secondary_image": "/about/1.webp",
+      "at_a_glance_label": "AT A GLANCE",
+      "stats": [
+        { "icon": "users", "value": "15+", "label": "Years of Fertility Expertise" },
+        { "icon": "stethoscope", "value": "5,000+", "label": "Successful IVF Pregnancies" }
+      ]
+    },
+    "services": {
+      "eyebrow": "OUR SERVICES",
+      "title_line1": "Comprehensive IVF",
+      "title_highlight": "Services",
+      "description": "At Miracle IVF, we offer a complete range of advanced fertility treatments and supportive services designed to help you overcome infertility and achieve your dream of parenthood.",
+      "button_text": "Explore Our IVF Services",
+      "button_link": "/services",
+      "items": [
+        {
+          "slug": "ivf-treatment",
+          "icon": "flask",
+          "title": "IVF Treatment",
+          "description": "Advanced in vitro fertilization for couples facing conception challenges.",
+          "image": "/hero/h1.webp",
+          "callout": "IVF offers hope for couples facing fertility challenges with advanced medical expertise and a personalized approach.",
+          "help_body": "IVF is ideal for blocked fallopian tubes, endometriosis, male factor infertility, or unexplained infertility, maximizing your chances of a healthy pregnancy.",
+          "care_items": [
+            { "title": "Personalized Stimulation Protocol", "desc": "Tailored hormone dosages based on your AMH, AFC, and ovarian response." },
+            { "title": "Precision Embryology Lab", "desc": "Time-lapse incubators and strict air-quality control for optimal embryo growth." },
+            { "title": "Blastocyst Culture & Transfer", "desc": "Selecting the highest-quality Day-5 blastocyst for implantation." },
+            { "title": "Post-Transfer Luteal Support", "desc": "Dedicated hormonal monitoring and emotional care through your two-week wait." }
+          ]
+        },
+        {
+          "slug": "icsi-treatment",
+          "icon": "microscope",
+          "title": "ICSI Treatment",
+          "description": "A specialized IVF technique to improve fertilization success.",
+          "image": "/about/1.webp",
+          "callout": "ICSI overcomes severe male factor infertility by selecting and injecting a single healthy sperm directly into each mature egg.",
+          "help_body": "Recommended for low sperm count, poor motility, abnormal morphology, or previous failed fertilization in conventional IVF cycles.",
+          "care_items": [
+            { "title": "High-Magnification Sperm Selection", "desc": "Microscopic evaluation to pick the healthiest, most motile sperm." },
+            { "title": "Micromanipulation Expertise", "desc": "Performed by senior embryologists using precision hydraulic micromanipulators." },
+            { "title": "Improved Fertilization Rates", "desc": "Significantly boosts fertilization outcomes even with surgical sperm retrieval." },
+            { "title": "Integrated Andrology Support", "desc": "Coordinated care with our andrology specialists for male fertility optimization." }
+          ]
+        },
+        {
+          "slug": "egg-freezing",
+          "icon": "snowflake",
+          "title": "Egg Freezing",
+          "description": "Preserve your eggs for future pregnancy and family planning.",
+          "image": "/images/why-choose-lab.webp",
+          "callout": "Egg freezing empowers women to preserve their peak fertility potential for future family-building on their own timeline.",
+          "help_body": "Ideal for career planning, delaying motherhood, or preserving fertility prior to medical treatments such as chemotherapy.",
+          "care_items": [
+            { "title": "Ovarian Reserve Assessment", "desc": "Comprehensive AMH and ultrasound evaluation to plan your optimal retrieval cycle." },
+            { "title": "Gentle Stimulation & Retrieval", "desc": "Minimally invasive, comfortable egg collection under light sedation." },
+            { "title": "Ultra-Rapid Vitrification", "desc": "Flash-freezing technology preventing ice crystals for >95% post-thaw survival." },
+            { "title": "Secure Long-Term Cryostorage", "desc": "24/7 monitored liquid nitrogen tanks with dual-alarm safety protocols." }
+          ]
+        },
+        {
+          "slug": "embryo-freezing",
+          "icon": "sparkles",
+          "title": "Embryo Freezing",
+          "description": "Safely freeze and store healthy embryos for future use.",
+          "featured": true,
+          "image": "/images/services-embryo.webp",
+          "callout": "Embryo cryopreservation lets you store surplus high-grade embryos safely for future frozen embryo transfer (FET) cycles.",
+          "help_body": "Eliminates the need for repeated ovarian stimulation, offering high pregnancy rates in natural or medicated FET cycles.",
+          "care_items": [
+            { "title": "Blastocyst Grading & Selection", "desc": "Only viable, high-quality embryos are selected for cryopreservation." },
+            { "title": "Closed-System Vitrification", "desc": "Rapid cooling protocols ensuring maximum structural integrity upon thawing." },
+            { "title": "Flexible Future FET Planning", "desc": "Prepare your uterine lining calmly for future sibling journeys." },
+            { "title": "Dedicated Cryo-Bank Tracking", "desc": "Barcoded double-witnessing system for complete peace of mind." }
+          ]
+        },
+        {
+          "slug": "iui-treatment",
+          "icon": "heartPulse",
+          "title": "IUI Treatment",
+          "description": "A simple and effective fertility treatment to increase the chances of conception.",
+          "image": "/hero/h2.webp",
+          "callout": "IUI is a gentle, minimally invasive first-line fertility treatment that places washed sperm directly into the uterus.",
+          "help_body": "Recommended for mild male factor infertility, cervical mucus issues, ovulatory dysfunction, or unexplained infertility.",
+          "care_items": [
+            { "title": "Ovulation Induction & Tracking", "desc": "Serial ultrasound follicular monitoring to pinpoint your exact fertile window." },
+            { "title": "Density-Gradient Sperm Wash", "desc": "Concentrating the fastest, healthiest sperm while removing seminal debris." },
+            { "title": "Quick, Painless Insemination", "desc": "A 10-minute outpatient procedure requiring no anesthesia or downtime." },
+            { "title": "Luteal Phase Follow-Up", "desc": "Supportive progesterone guidance and timely pregnancy testing." }
+          ]
+        },
+        {
+          "slug": "surrogacy-services",
+          "icon": "baby",
+          "title": "Surrogacy Services",
+          "description": "Ethical and supportive surrogacy solutions to help you build your family.",
+          "image": "/about/2.webp",
+          "callout": "Our ethical surrogacy program provides transparent medical, legal, and emotional support for intended parents.",
+          "help_body": "Designed for couples facing uterine factor infertility, recurrent implantation failure, or medical contraindications to pregnancy.",
+          "care_items": [
+            { "title": "Comprehensive Medical Screening", "desc": "Thorough health, infectious, and psychological evaluation of all participants." },
+            { "title": "Synchronized Embryo Transfer", "desc": "Coordinated IVF and uterine preparation for optimal implantation." },
+            { "title": "Legal & Ethical Compliance", "desc": "Full adherence to national ART & surrogacy guidelines and documentation." },
+            { "title": "Dedicated Care Coordinator", "desc": "Continuous updates and compassionate support throughout the pregnancy." }
+          ]
+        },
+        {
+          "slug": "pgt-genetic-testing",
+          "icon": "dna",
+          "title": "PGT (Genetic Testing)",
+          "description": "Genetic screening of embryos to ensure a healthy pregnancy and reduce risks.",
+          "image": "/images/blog-ivf-vs-iui.webp",
+          "callout": "Preimplantation Genetic Testing screens embryos for chromosomal or single-gene conditions before transfer.",
+          "help_body": "Helps reduce miscarriage risk, improves implantation per transfer, and prevents inherited genetic disorders from passing to your baby.",
+          "care_items": [
+            { "title": "Precision Trophectoderm Biopsy", "desc": "Safe laser-assisted sampling of 4–6 outer cells at the blastocyst stage." },
+            { "title": "PGT-A & PGT-M Screening", "desc": "Testing for aneuploidy (chromosomal count) and specific single-gene conditions." },
+            { "title": "Genetic Counseling", "desc": "Clear explanation of test reports by certified reproductive geneticists." },
+            { "title": "Higher Live-Birth Efficiency", "desc": "Prioritizing chromosomally normal (euploid) embryos for transfer." }
+          ]
+        },
+        {
+          "slug": "fertility-preservation",
+          "icon": "shieldCheck",
+          "title": "Fertility Preservation",
+          "description": "Advanced options to safeguard your reproductive health for the future.",
+          "image": "/images/blog-early-signs.webp",
+          "callout": "Fertility preservation safeguards eggs, sperm, or embryos before medical treatments or age-related decline.",
+          "help_body": "Fast-track preservation protocols for oncology patients, autoimmune conditions, or individuals planning future parenthood.",
+          "care_items": [
+            { "title": "Rapid Onco-Fertility Scheduling", "desc": "Priority consultations within 48 hours so medical treatment is never delayed." },
+            { "title": "Egg, Sperm & Embryo Freezing", "desc": "Tailored preservation options for women, men, and couples." },
+            { "title": "Safe Vitrification Protocols", "desc": "High post-thaw viability backed by strict laboratory quality control." },
+            { "title": "Future Family-Building Support", "desc": "Seamless transition to FET or IVF whenever you are ready." }
+          ]
+        }
+      ]
+    },
+    "why_choose": {
+      "eyebrow": "WHY CHOOSE US",
+      "title_line1": "IVF Care That Brings",
+      "title_highlight": "New Beginnings",
+      "description": "At Miracle IVF, we combine advanced reproductive care, experienced specialists, and a compassionate approach to help you overcome infertility and complete your family.",
+      "left_image": "/images/why-choose-couple.webp",
+      "badge_text": "Compassionate • Ethical • Transparent • Supportive",
+      "features": [
+        { "icon": "cpu", "title": "Advanced IVF Technology" },
+        { "icon": "trendingUp", "title": "Higher Success Rates" },
+        { "icon": "heartHandshake", "title": "Patient-Centric & Compassionate Care" },
+        { "icon": "award", "title": "Experienced Fertility Specialists" }
+      ],
+      "bottom_image": "/images/why-choose-lab.webp",
+      "card_title": "Comprehensive IVF Solutions",
+      "card_description": "From fertility evaluation and personalized treatment plans to advanced IVF, ICSI, and embryo care, we offer end-to-end solutions under one roof.",
+      "button_text": "Book a Consultation",
+      "button_link": "/contact"
+    },
+    "testimonials": {
+      "eyebrow": "Testimonial",
+      "title_line1": "Real IVF Stories from",
+      "title_highlight": "Our Families",
+      "description": "Hear from couples who trusted us with their fertility journey and are now celebrating the joy of parenthood through IVF.",
+      "items": [
+        {
+          "quote": "“Our IVF journey was smooth and well-supported. The team explained every step and gave us true hope.”",
+          "name": "Maria L.",
+          "role": "IVF Parent",
+          "avatar": "/images/about-couple.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“The care, guidance, and expertise we received during our IVF treatment were exceptional. Today, we are proud parents!”",
+          "name": "Sarah W",
+          "role": "IVF Success Story",
+          "avatar": "/images/why-choose-couple.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“From the first consultation to a successful pregnancy, our IVF experience was handled with great care and professionalism.”",
+          "name": "Mina S",
+          "role": "IVF Parent",
+          "avatar": "/images/services-embryo.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“After years of trying, IVF at your clinic helped us finally hold our baby. We are forever grateful!”",
+          "name": "Mina S.",
+          "role": "Successful IVF Parent",
+          "avatar": "/images/blog-early-signs.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“A compassionate team, personalized treatment, and constant support made our IVF journey a positive experience.”",
+          "name": "Emily J.",
+          "role": "IVF Parent",
+          "avatar": "/images/blog-featured.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“Thanks to the expert team and advanced IVF treatment, our dream of starting a family finally came true.”",
+          "name": "Sarah W",
+          "role": "Successful IVF Parent",
+          "avatar": "/images/hero-consult.webp",
+          "rating": 5
+        },
+        {
+          "quote": "“We truly appreciate the transparency and encouragement throughout our IVF cycle. Highly recommended!”",
+          "name": "Priya K.",
+          "role": "IVF Parent",
+          "avatar": "/images/about-couple.webp",
+          "rating": 5
+        }
+      ]
+    },
+    "faq": {
+      "title_line1": "Frequently",
+      "title_line2": "Asked",
+      "title_line3": "Questions",
+      "subtitle": "Have questions about IVF? Find clear answers here.",
+      "button_text": "Contact Us",
+      "button_link": "/contact",
+      "items": [
+        {
+          "question": "What is IVF and how does it work?",
+          "answer": "IVF (In Vitro Fertilization) is a fertility treatment where eggs are retrieved from the ovaries, fertilized with sperm in a lab, and the resulting embryo is transferred to the uterus to help achieve pregnancy."
+        },
+        {
+          "question": "Who can consider IVF treatment?",
+          "answer": "IVF is recommended for couples facing blocked fallopian tubes, male factor infertility, ovulation disorders, endometriosis, unexplained infertility, or those using donor eggs/sperm."
+        },
+        {
+          "question": "What is the success rate of IVF?",
+          "answer": "IVF success rates depend on age, ovarian reserve, and embryo quality. At Miracle IVF, our advanced lab protocols and personalized care deliver consistently high success rates."
+        },
+        {
+          "question": "How many IVF cycles are usually needed?",
+          "answer": "Many couples conceive in their first or second cycle, though it varies per individual. Our specialists review every cycle closely to optimize your chances."
+        },
+        {
+          "question": "Is the IVF procedure safe?",
+          "answer": "Yes, IVF is a well-established and safe procedure when performed by experienced fertility specialists with careful hormonal monitoring."
+        }
+      ]
+    },
+    "blog": {
+      "eyebrow": "Our Blog",
+      "title": "Insights & Tips on IVF and Fertility",
+      "subtitle": "Expert guidance, success stories, and the latest in fertility care to support your journey to parenthood.",
+      "button_text": "Read More",
+      "featured": {
+        "slug": "complete-guide-to-ivf-treatment",
+        "category": "IVF & FERTILITY",
+        "date": "Jun 15, 2026",
+        "title": "A Complete Guide to IVF Treatment",
+        "excerpt": "Understand the IVF process, key steps, benefits, and what to expect during your fertility journey.",
+        "image": "/images/blog-featured.webp",
+        "author": "Dr. Neha Sharma",
+        "read_time": "6 Min Read",
+        "quote": "Every IVF journey begins with clarity, compassion, and a personalized plan built around your unique biology.",
+        "section1_title": "Understanding How IVF Works",
+        "section1_body": "In Vitro Fertilization (IVF) is a proven assisted reproductive technology where mature eggs are retrieved, fertilized with sperm in a controlled embryology lab, and transferred to the uterus.",
+        "section1_image": "/about/2.webp",
+        "steps_title": "Key Stages of Your IVF Cycle",
+        "steps": [
+          { "badge": "Stage 01", "desc": "Ovarian stimulation with tailored hormone protocols." },
+          { "badge": "Stage 02", "desc": "Gentle ultrasound-guided egg retrieval procedure." },
+          { "badge": "Stage 03", "desc": "Precision fertilization & blastocyst culture in lab." },
+          { "badge": "Stage 04", "desc": "Embryo transfer & dedicated luteal phase support." }
+        ],
+        "tips_title": "Preparing Your Body for IVF",
+        "tips_body": "Balanced nutrition, adequate hydration, stress reduction, and following your specialist's medication schedule help optimize egg quality and implantation.",
+        "tips_image": "/images/mission.webp",
+        "conclusion": "With modern IVF protocols and compassionate care, thousands of couples achieve healthy pregnancies every year."
+      },
+      "posts": [
+        {
+          "slug": "ivf-vs-iui-which-fertility-treatment-is-right-for-you",
+          "category": "FERTILITY",
+          "date": "Jun 10, 2026",
+          "title": "IVF vs IUI: Which Fertility Treatment is Right for You?",
+          "excerpt": "Compare IVF and IUI success rates, procedures, and suitability to choose the best path.",
+          "image": "/images/blog-ivf-vs-iui.webp",
+          "author": "Dr. Arjun Mehta",
+          "read_time": "5 Min Read",
+          "quote": "Choosing between IUI and IVF depends on age, diagnosis, and your reproductive timeline.",
+          "section1_title": "Key Differences Between IUI and IVF",
+          "section1_body": "IUI places washed sperm directly into the uterus around ovulation, while IVF involves fertilizing eggs in the lab and transferring the healthiest embryo.",
+          "section1_image": "/hero/h1.webp",
+          "steps_title": "How Specialists Help You Decide",
+          "steps": [
+            { "badge": "Factor 01", "desc": "Maternal age and ovarian reserve (AMH) levels." },
+            { "badge": "Factor 02", "desc": "Fallopian tube patency and uterine health." },
+            { "badge": "Factor 03", "desc": "Semen analysis parameters and motility." },
+            { "badge": "Factor 04", "desc": "Previous fertility treatment history." }
+          ],
+          "tips_title": "Questions to Ask Your Doctor",
+          "tips_body": "Discuss expected success rates per cycle, medication requirements, and emotional readiness before choosing your treatment plan.",
+          "tips_image": "/about/1.webp",
+          "conclusion": "Both IUI and IVF are effective when matched to the right diagnosis. A thorough fertility workup is the best first step."
+        },
+        {
+          "slug": "top-lifestyle-tips-to-improve-fertility-naturally",
+          "category": "WELLNESS",
+          "date": "Jun 05, 2026",
+          "title": "Top Lifestyle Tips to Improve Fertility Naturally",
+          "excerpt": "Simple nutrition, stress management, and daily habits that support reproductive health.",
+          "image": "/images/blog-lifestyle.webp",
+          "author": "Dr. Pooja Verma",
+          "read_time": "4 Min Read",
+          "quote": "Small, consistent daily habits create a healthier foundation for conception and pregnancy.",
+          "section1_title": "Why Daily Habits Matter for Fertility",
+          "section1_body": "Nutrition, sleep quality, and stress hormones directly influence ovulation, egg quality, and sperm health in both partners.",
+          "section1_image": "/images/why-choose-couple.webp",
+          "steps_title": "4 Pillars of Fertility Wellness",
+          "steps": [
+            { "badge": "Nutrition", "desc": "Antioxidant-rich foods, leafy greens, and healthy fats." },
+            { "badge": "Movement", "desc": "Moderate daily exercise without overtraining." },
+            { "badge": "Sleep", "desc": "7–8 hours of restorative sleep for hormonal balance." },
+            { "badge": "Mindfulness", "desc": "Yoga, meditation, and reducing chronic stress." }
+          ],
+          "tips_title": "Habits to Avoid While Trying",
+          "tips_body": "Limiting caffeine, avoiding smoking and alcohol, and maintaining a healthy BMI significantly improve natural and assisted conception.",
+          "tips_image": "/images/services-embryo.webp",
+          "conclusion": "Combining healthy lifestyle choices with expert medical guidance gives you the strongest possible start."
+        },
+        {
+          "slug": "early-signs-of-pregnancy-after-ivf",
+          "category": "PREGNANCY",
+          "date": "May 28, 2026",
+          "title": "Early Signs of Pregnancy After IVF: What to Look For",
+          "excerpt": "Learn about common early symptoms after embryo transfer and when to take your test.",
+          "image": "/images/blog-early-signs.webp",
+          "author": "Dr. Rajiv Khanna",
+          "read_time": "5 Min Read",
+          "quote": "The two-week wait requires patience—remember that every body responds differently after embryo transfer.",
+          "section1_title": "What Happens After Embryo Transfer",
+          "section1_body": "During the two-week wait, the embryo implants into the uterine lining. Progesterone support may also cause symptoms similar to early pregnancy.",
+          "section1_image": "/images/why-choose-lab.webp",
+          "steps_title": "Common Early Signs to Notice",
+          "steps": [
+            { "badge": "Sign 01", "desc": "Mild cramping or light implantation spotting." },
+            { "badge": "Sign 02", "desc": "Breast tenderness and mild bloating." },
+            { "badge": "Sign 03", "desc": "Increased fatigue and subtle mood shifts." },
+            { "badge": "Sign 04", "desc": "Frequent urination as hCG levels rise." }
+          ],
+          "tips_title": "When to Take Your Pregnancy Test",
+          "tips_body": "Wait for your scheduled beta-hCG blood test 12–14 days post-transfer for the most accurate result, rather than testing too early.",
+          "tips_image": "/hero/h2.webp",
+          "conclusion": "Stay in close touch with your Miracle IVF care team during the two-week wait and continue all prescribed medications."
+        }
+      ]
+    },
+    "gallery": {
+      "items": [
+        { "src": "/hero/h2.webp", "title": "Miracle IVF Fertility Centre" },
+        { "src": "/images/why-choose-lab.webp", "title": "Advanced Embryology Lab" },
+        { "src": "/about/2.webp", "title": "Patient Consultation Suite" },
+        { "src": "/about/1.webp", "title": "Precision ICSI Equipment" },
+        { "src": "/images/why-choose-couple.webp", "title": "Happy Parenthood Moments" },
+        { "src": "/images/blog-ivf-vs-iui.webp", "title": "Ultrasound & Diagnostics" },
+        { "src": "/images/mission.webp", "title": "Newborn Care & Hope" },
+        { "src": "/images/blog-lifestyle.webp", "title": "Modern Clinic Lounge" },
+        { "src": "/images/services-embryo.webp", "title": "Maternal Wellness" },
+        { "src": "/hero/h1.webp", "title": "Fertility Laboratory" },
+        { "src": "/images/vision.webp", "title": "Cellular Research" },
+        { "src": "/images/blog-early-signs.webp", "title": "Positive Outcomes" }
+      ]
+    },
+    "privacyPolicy": {
+      "sections": [
+        {
+          "heading": "1. Information We Collect",
+          "body": "We collect personal and medical information that you voluntarily provide when booking an appointment, submitting an enquiry, or consulting with our fertility specialists."
+        },
+        {
+          "heading": "2. How We Use Your Information",
+          "body": "Your information is used strictly to schedule consultations, provide personalized fertility care, and communicate important updates regarding your treatment."
+        },
+        {
+          "heading": "3. Confidentiality & Security",
+          "body": "Miracle IVF adheres to strict medical privacy standards. All patient records and consultation details are kept confidential and protected."
+        }
+      ]
+    },
+    "termsConditions": {
+      "sections": [
+        {
+          "heading": "1. Medical Disclaimer",
+          "body": "Information provided on this website is for educational purposes and does not replace an in-person consultation with a qualified fertility specialist."
+        },
+        {
+          "heading": "2. Appointments & Consultations",
+          "body": "Appointments are subject to specialist availability. Please notify our clinic at least 24 hours in advance if you need to reschedule."
+        },
+        {
+          "heading": "3. Intellectual Property",
+          "body": "All content, branding, and visual assets on this website belong to Miracle IVF Fertility Centre."
+        }
+      ]
+    },
+    "stats": {
+      "items": [
+        { "value": "5K", "label": "HAPPY PATIENTS" },
+        { "value": "76", "label": "SPECIALISTS" },
+        { "value": "18", "label": "EXPERIENCE" },
+        { "value": "24", "label": "WINNING AWARDS" }
+      ]
+    },
+    "team": {
+      "title_line1": "Our",
+      "title_highlight": "Team",
+      "subtitle": "Meet our experienced and compassionate team dedicated to supporting you on your fertility journey.",
+      "members": [
+        {
+          "slug": "dr-neha-sharma",
+          "name": "Dr. Neha Sharma",
+          "role": "Fertility Specialist",
+          "qualification": "MD, DGO, Fellowship in IVF",
+          "experience": "15+ Years of Experience",
+          "icon": "stethoscope",
+          "image": "/team/t1.webp",
+          "bio": "Dr. Neha Sharma is a leading fertility specialist with extensive experience in Assisted Reproductive Technologies (ART), including IVF, IUI, and ICSI. She is committed to providing personalized, compassionate, and evidence-based fertility care.",
+          "about": "Dr. Neha Sharma specializes in reproductive medicine and infertility treatment, with a patient-first approach. Her expertise in advanced fertility procedures and her empathetic care have helped thousands of couples start their journey to parenthood.",
+          "stats": [
+            { "value": "15+", "label": "Years of Experience" },
+            { "value": "5,000+", "label": "Happy Patients" },
+            { "value": "2,000+", "label": "IVF Cycles" },
+            { "value": "98%", "label": "Patient Satisfaction" }
+          ],
+          "education": [
+            "MD – Obstetrics & Gynaecology",
+            "DGO – Gynaecology & Obstetrics",
+            "Fellowship in IVF & Reproductive Medicine"
+          ],
+          "clinical_experience": [
+            "15+ years of experience in fertility and reproductive care",
+            "Expertise in ART and advanced IVF techniques",
+            "Successfully treated 5,000+ fertility cases",
+            "Special focus on complex and recurrent infertility"
+          ],
+          "specializations": [
+            "IVF (In Vitro Fertilization)",
+            "IUI (Intrauterine Insemination)",
+            "ICSI (Intracytoplasmic Sperm Injection)",
+            "Fertility Preservation (Egg/Sperm Freezing)",
+            "Management of Recurrent Pregnancy Loss",
+            "PCOS & Hormonal Fertility Issues"
+          ],
+          "hours": [
+            { "day": "Mon – Sat", "time": "10:00 AM – 06:00 PM" },
+            { "day": "Sunday", "time": "By Appointment Only" }
+          ]
+        },
+        {
+          "slug": "dr-arjun-mehta",
+          "name": "Dr. Arjun Mehta",
+          "role": "IVF Consultant",
+          "qualification": "MD, DNB (Obstetrics & Gynaecology)",
+          "experience": "12+ Years of Experience",
+          "icon": "heartPulse",
+          "image": "/team/t2.webp",
+          "bio": "Dr. Arjun Mehta is a senior IVF Consultant known for precision ovarian stimulation protocols, minimally invasive fertility surgery, and high clinical pregnancy rates.",
+          "about": "With over 12 years of clinical excellence, Dr. Arjun Mehta combines evidence-based reproductive endocrinology with transparent patient counseling.",
+          "stats": [
+            { "value": "12+", "label": "Years of Experience" },
+            { "value": "3,800+", "label": "Happy Patients" },
+            { "value": "1,600+", "label": "IVF Cycles" },
+            { "value": "97%", "label": "Patient Satisfaction" }
+          ],
+          "education": [
+            "MD – Obstetrics & Gynaecology",
+            "DNB – Reproductive Medicine",
+            "Diploma in Laparoscopy & Hysteroscopy"
+          ],
+          "clinical_experience": [
+            "12+ years in high-complexity IVF & ICSI protocols",
+            "Specialist in poor ovarian responder management",
+            "Over 1,600 successful embryo transfers"
+          ],
+          "specializations": [
+            "IVF & ICSI Protocols",
+            "Hysteroscopy & Laparoscopy",
+            "Endometriosis Fertility Care",
+            "Donor Egg & Embryo Programs",
+            "Male & Female Infertility Workup"
+          ],
+          "hours": [
+            { "day": "Mon – Sat", "time": "09:30 AM – 05:30 PM" },
+            { "day": "Sunday", "time": "By Appointment Only" }
+          ]
+        },
+        {
+          "slug": "dr-pooja-verma",
+          "name": "Dr. Pooja Verma",
+          "role": "Embryologist",
+          "qualification": "M.Sc. Clinical Embryology",
+          "experience": "10+ Years of Experience",
+          "icon": "microscope",
+          "image": "/team/t3.webp",
+          "bio": "Dr. Pooja Verma leads the Miracle IVF embryology laboratory, overseeing ICSI micromanipulation, blastocyst culture, and vitrification with world-class quality standards.",
+          "about": "Her meticulous lab protocols and expertise in preimplantation genetic testing (PGT) ensure optimal embryo viability and high implantation rates.",
+          "stats": [
+            { "value": "10+", "label": "Years of Experience" },
+            { "value": "4,200+", "label": "Embryos Cultured" },
+            { "value": "99%", "label": "Cryo Survival Rate" },
+            { "value": "98%", "label": "Lab Quality Score" }
+          ],
+          "education": [
+            "M.Sc. – Clinical Embryology",
+            "Certified Senior Embryologist (ESHRE)",
+            "Advanced Training in Vitrification & PGT"
+          ],
+          "clinical_experience": [
+            "10+ years heading state-of-the-art IVF laboratories",
+            "Expert in ICSI, laser-assisted hatching & PGT biopsy",
+            "Strict air-quality and incubator QC management"
+          ],
+          "specializations": [
+            "ICSI Micromanipulation",
+            "Blastocyst Culture",
+            "Egg & Embryo Vitrification",
+            "PGT-A / PGT-M Biopsy",
+            "Time-Lapse Embryo Monitoring"
+          ],
+          "hours": [
+            { "day": "Mon – Sat", "time": "09:00 AM – 05:00 PM" },
+            { "day": "Sunday", "time": "Lab On-Call" }
+          ]
+        },
+        {
+          "slug": "dr-rajiv-khanna",
+          "name": "Dr. Rajiv Khanna",
+          "role": "Andrologist",
+          "qualification": "MD, Andrology & Male Infertility",
+          "experience": "18+ Years of Experience",
+          "icon": "award",
+          "image": "/team/t4.webp",
+          "bio": "Dr. Rajiv Khanna is a renowned Andrologist specializing in male factor infertility, micro-TESE, sperm DNA fragmentation, and hormonal optimization.",
+          "about": "With 18+ years of dedicated experience, Dr. Khanna provides comprehensive, discreet, and effective solutions for complex male fertility challenges.",
+          "stats": [
+            { "value": "18+", "label": "Years of Experience" },
+            { "value": "4,500+", "label": "Patients Helped" },
+            { "value": "1,200+", "label": "Micro-TESE Cases" },
+            { "value": "97%", "label": "Patient Satisfaction" }
+          ],
+          "education": [
+            "MD – Urology & Andrology",
+            "Fellowship in Male Reproductive Medicine",
+            "Advanced Microsurgical Sperm Retrieval Training"
+          ],
+          "clinical_experience": [
+            "18+ years in male infertility & reproductive urology",
+            "Pioneered micro-TESE & PESA/TESA procedures",
+            "Published researcher in sperm DNA integrity"
+          ],
+          "specializations": [
+            "Male Factor Infertility",
+            "Micro-TESE & TESA/PESA",
+            "Sperm DNA Fragmentation Care",
+            "Varicocele & Hormonal Therapy",
+            "Sperm Cryopreservation"
+          ],
+          "hours": [
+            { "day": "Mon – Sat", "time": "10:00 AM – 06:00 PM" },
+            { "day": "Sunday", "time": "By Appointment Only" }
+          ]
+        }
+      ]
+    },
+    "missionVision": {
+      "mission": {
+        "title_line1": "Our",
+        "title_highlight": "Mission",
+        "icon": "target",
+        "description": "Our mission is to make parenthood possible for every aspiring family by delivering advanced, ethical, and personalized fertility care in a compassionate and supportive environment.",
+        "image": "/images/mission.webp",
+        "points": [
+          { "icon": "flask", "label": "Advanced Treatments" },
+          { "icon": "users", "label": "Personalized Care" },
+          { "icon": "shieldCheck", "label": "Ethical & Transparent Approach" }
+        ]
+      },
+      "vision": {
+        "title_line1": "Our",
+        "title_highlight": "Vision",
+        "icon": "eye",
+        "description": "Our vision is to be a trusted leader in fertility and reproductive health, known for high success rates, innovative treatment options, and a patient-first approach.",
+        "image": "/images/vision.webp",
+        "points": [
+          { "icon": "award", "label": "Higher Success Rates" },
+          { "icon": "sprout", "label": "Continuous Innovation" },
+          { "icon": "heartHandshake", "label": "Patient-First Philosophy" }
+        ]
+      }
+    },
+    "contact": {
+      "cards": [
+        {
+          "icon": "mapPin",
+          "title": "Address Line",
+          "lines": ["123 Education Lane, New York, NY 10001"]
+        },
+        {
+          "icon": "phone",
+          "title": "Phone Number",
+          "lines": ["+100000000000"]
+        },
+        {
+          "icon": "mail",
+          "title": "Mail Address",
+          "lines": ["info@xyz.com"]
+        }
+      ],
+      "eyebrow": "GET IN TOUCH",
+      "title": "Book An Appointment",
+      "map_url": "https://www.google.com/maps?q=New+York,NY+10001&output=embed",
+      "button_text": "Book an Appointment"
+    },
+    "awards": {
+      "eyebrow": "OVERVIEW",
+      "title": "Awards & Achievements",
+      "description": "A reflection of our commitment to clinical excellence, innovation, and trusted fertility care, these awards and recognitions highlight the impact we've made in helping families achieve their dream of parenthood.",
+      "overview_image": "/awards/award.webp",
+      "list_title": "Our Awards & Recognitions",
+      "items": [
+        {
+          "title": "Excellence in Fertility Care",
+          "year": "2025",
+          "image": "/awards/aw1.webp"
+        },
+        {
+          "title": "Best IVF Centre of the Year",
+          "year": "2024",
+          "image": "/awards/aw2.webp"
+        },
+        {
+          "title": "Patient Trust & Satisfaction Award",
+          "year": "2023",
+          "image": "/awards/aw3.webp"
+        },
+        {
+          "title": "Innovation in Reproductive Health",
+          "year": "2022",
+          "image": "/awards/aw4.webp"
+        }
+      ]
+    },
+    "appointment": {
+      "why_title_line1": "Why Book with",
+      "why_title_line2": "Miracle IVF?",
+      "benefits": [
+        { "icon": "users", "title": "Consult with Experienced Specialists" },
+        { "icon": "calendar", "title": "Flexible Appointment Slots" },
+        { "icon": "message", "title": "Personalized Treatment Guidance" },
+        { "icon": "lock", "title": "Confidential & Compassionate Care" }
+      ],
+      "bottom_image": "/images/appointment.webp",
+      "form_title": "Book Your Appointment",
+      "time_slots": ["10:00 AM – 12:00 PM", "12:00 PM – 03:00 PM", "03:00 PM – 06:00 PM"],
+      "consultation_types": ["IVF Consultation", "IUI Consultation", "ICSI / Male Fertility", "Egg / Embryo Freezing"],
+      "button_text": "Book Appointment"
+    }
+  }
+}
