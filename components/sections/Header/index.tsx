@@ -162,7 +162,7 @@ export default function Header({ data }: { data: HeaderData }) {
     <header ref={headerRef} className="sticky top-0 z-50 w-full bg-white shadow-sm">
       <div className="relative flex flex-col lg:flex-row items-stretch">
         {/* Left Diagonal Logo Panel */}
-        <div className="relative bg-[#F4F6EE] lg:w-[270px] xl:w-[300px] shrink-0 flex items-center justify-between lg:justify-center px-4 sm:px-6 py-3 lg:py-0 lg:[clip-path:polygon(0_0,88%_0,100%_100%,0_100%)] z-20">
+        <div className="relative bg-[#F4F6EE] lg:w-[220px] xl:w-[280px] shrink-0 flex items-center justify-between lg:justify-center px-4 sm:px-6 py-2.5 lg:py-0 lg:[clip-path:polygon(0_0,88%_0,100%_100%,0_100%)] z-20">
           <Link href="/" className="hdr-logo flex items-center">
             <img
               src={data.logo_image}
@@ -229,8 +229,8 @@ export default function Header({ data }: { data: HeaderData }) {
           </div>
 
           {/* Main Navbar (Desktop) */}
-          <div className="hdr-navbar hidden lg:flex items-center justify-between gap-4 lg:pl-14 pr-6 xl:pr-8 h-14 bg-white">
-            <nav className="flex items-center gap-3.5 xl:gap-5 text-[11px] xl:text-[12px] font-medium text-[#222922]">
+          <div className="hdr-navbar hidden lg:flex items-center justify-between gap-2 xl:gap-4 lg:pl-12 xl:pl-14 pr-4 xl:pr-8 h-14 bg-white">
+            <nav className="flex items-center gap-2.5 xl:gap-5 text-[11px] xl:text-[12px] font-medium text-[#222922]">
               {data.links.map((link) => {
                 const active = isLinkActive(link.href, link.sublinks);
                 return (
@@ -273,11 +273,11 @@ export default function Header({ data }: { data: HeaderData }) {
               })}
             </nav>
 
-            <div className="flex items-center gap-4 shrink-0">
+            <div className="flex items-center gap-2.5 xl:gap-4 shrink-0">
               <span className="h-6 w-px bg-slate-200" />
               <Link
                 href={data.button_link}
-                className="hdr-cta inline-flex items-center gap-2 rounded-full bg-[#C5D89D] hover:bg-[#b5cb89] text-[#222922] px-4 py-2 text-xs font-bold whitespace-nowrap transition-all duration-200 hover:scale-[1.02] shadow-xs"
+                className="hdr-cta inline-flex items-center gap-1.5 xl:gap-2 rounded-full bg-[#C5D89D] hover:bg-[#b5cb89] text-[#222922] px-3 xl:px-4 py-2 text-[11px] xl:text-xs font-bold whitespace-nowrap transition-all duration-200 hover:scale-[1.02] shadow-xs"
               >
                 <Calendar className="w-3.5 h-3.5" />
                 <span>{data.button_text}</span>

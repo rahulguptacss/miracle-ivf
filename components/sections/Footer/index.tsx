@@ -152,7 +152,7 @@ export default function Footer({ data }: { data: FooterData }) {
               <img
                 src={data.logo_image}
                 alt={data.logo_text}
-                className="block h-16 sm:h-20 w-auto object-contain object-left brightness-0 invert"
+                className="block h-16 sm:h-20 w-auto object-contain object-left"
               />
             </Link>
 
